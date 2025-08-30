@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Mappa -->
+    <com.google.android.gms.maps.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Bottone: torna al centro (nostra posizione) -->
+
+    <!-- Barra info: GS / DIST / ETA  (tappabile per aprire la scheda) -->
+    <ImageButton
+        android:id="@+id/btnCenter"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center_vertical|end"
+        android:layout_margin="12dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Centra"
+        android:src="@android:drawable/ic_menu_mylocation" />
+
+    <TextView
+        android:id="@+id/txtBar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_gravity="bottom"
+        android:background="#80000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"
+        android:text="GS -- km/h - DIST -- KM\nETA -- min"
+        android:textAlignment="center"
+        android:textColor="@android:color/white"
+        android:textSize="11sp"/>
+
+
+
+    <!-- Scheda informazioni (compare sopra la barra) -->
+    <LinearLayout
+        android:id="@+id/infoSheet"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="#CC222222"
+        android:padding="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:elevation="8dp"
+        android:visibility="gone">
+
+
+
+        <TextView
+            android:id="@+id/txtInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/toggleAirspace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mostra/Nascondi CTR-ATZ"
+            android:textSize="10sp"   />           <!-- usa sp, non dp -->
+
+
+        <Button
+            android:id="@+id/closeSheet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chiudi"
+            android:textSize="10sp"/>
+        <!-- NUOVO: pulsante Nuova Rotta -->
+
+        <Button
+            android:id="@+id/btnNewRoute"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nuova Rotta"
+            android:textSize="10sp"
+             />
+
+
+
+    </LinearLayout>
+
+</FrameLayout>

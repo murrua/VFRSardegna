@@ -1,0 +1,35 @@
+name,icao,lat,lon,runway_length_m,runway_heading_deg,radio_freq_mhz,type
+Cagliari Elmas Airport,LIEE,39.251499,9.05428,0,0,0.0,large_airport
+Alghero-Fertilia Airport,LIEA,40.632099,8.29077,0,0,0.0,medium_airport
+Decimomannu Air Base,LIED,39.354198,8.97248,0,0,0.0,medium_airport
+Olbia Costa Smeralda Airport,LIEO,40.898701,9.51763,0,0,0.0,medium_airport
+Tortolì Airport,LIET,39.9188,9.68298,0,0,0.0,medium_airport
+Aviosuperficie Aliquirra,IT-0213,39.678,9.46299,0,0,0.0,small_airport
+Aviosuperficie Amici dell'Aria,IT-0398,39.327868,9.146871,0,0,0.0,small_airport
+Aviosuperficie Antica Sardegna,IT-0436,39.270695,9.538871,0,0,0.0,small_airport
+Aviosuperficie Chiusa-Zerfaliu,IT-0365,39.989504,8.723266,0,0,0.0,small_airport
+Aviosuperficie Dorgali,IT-0187,40.348344,9.547495,0,0,0.0,small_airport
+Aviosuperficie La Smeraldina,IT-0500,41.05793,9.433446,0,0,0.0,small_airport
+Aviosuperficie La Tana del Volo,IT-0414,39.269133,8.771811,0,0,0.0,small_airport
+Aviosuperficie Loelle,IT-0336,40.5701667,9.3173667,0,0,0.0,small_airport
+Aviosuperficie Privata Avielsar,IT-0522,39.498207,9.612477,0,0,0.0,small_airport
+Aviosuperficie Sa Doda,IT-0119,39.361731,8.868309,0,0,0.0,small_airport
+Aviosuperficie San Teodoro,IT-0346,40.802484,9.65839,0,0,0.0,small_airport
+Aviosuperficie Stintino,IT-0175,40.88295,8.25418,0,0,0.0,small_airport
+Aviosuperficie Torre Foghe,IT-0490,40.1833333,8.4694444,0,0,0.0,small_airport
+Aviosuperficie del Parteolla,IT-0413,39.400471,9.139151,0,0,0.0,small_airport
+Campo di Volo Air Ardara,IT-0357,40.625979,8.868129,0,0,0.0,small_airport
+Campo di Volo Maraclub Icamar,IT-0409,39.278216,9.25674,0,0,0.0,small_airport
+Campo di Volo Monreale,IT-0240,39.583099,8.773265,0,0,0.0,small_airport
+Campo di Volo Platamona,IT-0125,40.813333,8.470278,0,0,0.0,small_airport
+Campo di Volo Sardegna,IT-0120,39.621944,9.101944,0,0,0.0,small_airport
+Campo di Volo Thiesi,IT-0188,40.53542,8.6055,0,0,0.0,small_airport
+Campo di Volo Valledoria,IT-0337,40.929768,8.812227,0,0,0.0,small_airport
+Campo di Volo Vallermosa,IT-0381,39.3561,8.7919,0,0,0.0,small_airport
+Campo di volo Porto Pino,SU01,39.012206,8.601758,0,0,0.0,small_airport
+Il Volo Airfield,IT-0123,40.421944,8.686667,0,0,0.0,small_airport
+Linnarta Airfield,IT-0516,40.412091,9.723621,0,0,0.0,small_airport
+Oasi del Volo Airfield,IT-0507,39.407537,9.174867,0,0,0.0,small_airport
+Oristano-Fenosu Airport,LIER,39.895308,8.642661,0,0,0.0,small_airport
+Pista Vasa Airfield,IT-0338,41.046634,8.997749,0,0,0.0,small_airport
+Ulcor Airfield,IT-0380,39.9787,8.6792,0,0,0.0,small_airport
